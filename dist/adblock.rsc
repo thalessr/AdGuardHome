@@ -1,5 +1,5 @@
 # ============================================================
-# Last Update     : 2026-12-09 08:44:16
+# Last Update     : 2026-12-10 12:13:29
 /ip firewall address-list 
 add list=adblocker comment=AdGuardHome-ADblocker address=doubleclick.net
 add list=adblocker comment=AdGuardHome-ADblocker address=logs.netflix.com
