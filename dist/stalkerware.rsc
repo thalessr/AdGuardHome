@@ -1,5 +1,5 @@
 # ============================================================
-# Last Update     : 2026-12-29 05:23:00
+# Last Update     : 2026-12-30 04:18:30
 /ip firewall address-list 
 add list=stalkerware comment=AdGuardHome-Stalkerware address=12d60.appspot.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=12d60.firebaseio.com
