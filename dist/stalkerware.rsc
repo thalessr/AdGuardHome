@@ -1,5 +1,5 @@
 # ============================================================
-# Last Update     : 2027-01-01 04:45:41
+# Last Update     : 2027-01-02 04:13:03
 /ip firewall address-list 
 add list=stalkerware comment=AdGuardHome-Stalkerware address=12d60.appspot.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=12d60.firebaseio.com
@@ -78,6 +78,7 @@ add list=stalkerware comment=AdGuardHome-Stalkerware address=api.free-spy.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=api.lifecircle.app
 add list=stalkerware comment=AdGuardHome-Stalkerware address=api.mobilebackup.biz
 add list=stalkerware comment=AdGuardHome-Stalkerware address=api.mobilespy.at
+add list=stalkerware comment=AdGuardHome-Stalkerware address=api.monimaster.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=api.mycellspy.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=api.ogymogy.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=api.seniorsafetyapp.com
@@ -107,6 +108,7 @@ add list=stalkerware comment=AdGuardHome-Stalkerware address=app.antifurtodroid.
 add list=stalkerware comment=AdGuardHome-Stalkerware address=app.api.spyzie.wondershare.cn
 add list=stalkerware comment=AdGuardHome-Stalkerware address=app.appspy.net
 add list=stalkerware comment=AdGuardHome-Stalkerware address=app.foreverspy.com
+add list=stalkerware comment=AdGuardHome-Stalkerware address=app.refog.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=app.snoopza.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=app.xdspy.app
 add list=stalkerware comment=AdGuardHome-Stalkerware address=app.xyspy.com
@@ -348,6 +350,7 @@ add list=stalkerware comment=AdGuardHome-Stalkerware address=m.asgardtech.ru
 add list=stalkerware comment=AdGuardHome-Stalkerware address=m.lifecircle.app
 add list=stalkerware comment=AdGuardHome-Stalkerware address=maglook.eu
 add list=stalkerware comment=AdGuardHome-Stalkerware address=maxxspy.com
+add list=stalkerware comment=AdGuardHome-Stalkerware address=mbws.monimaster.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=mcloud-api.thd.cc
 add list=stalkerware comment=AdGuardHome-Stalkerware address=media-sync-a.copy9.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=media-sync-a.exactspy.com
@@ -477,6 +480,8 @@ add list=stalkerware comment=AdGuardHome-Stalkerware address=ogymoggy.firebaseio
 add list=stalkerware comment=AdGuardHome-Stalkerware address=olurdaolurdediler.shop
 add list=stalkerware comment=AdGuardHome-Stalkerware address=onespy-in-196211.firebaseio.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=onlinefundb.com
+add list=stalkerware comment=AdGuardHome-Stalkerware address=ovh1.refog.com
+add list=stalkerware comment=AdGuardHome-Stalkerware address=ovh3.hw.cab
 add list=stalkerware comment=AdGuardHome-Stalkerware address=package.mrec24.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=package2.mrec24.com
 add list=stalkerware comment=AdGuardHome-Stalkerware address=panel.spy24.net
